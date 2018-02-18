@@ -1,4 +1,4 @@
-# Steps of setting up SRA Toolkit on Ubuntu and testing
+# Setting up SRA Toolkit on Ubuntu
 
 ## Downloading SRA Toolkit:
 
